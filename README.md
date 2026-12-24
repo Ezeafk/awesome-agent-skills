@@ -115,6 +115,7 @@ Inclusion guide: 8-10 = recommended, 6-7 = acceptable with caveats, 4-5 = use wi
 | [LingyiChen-AI/comfyui-workflow-skill](https://github.com/LingyiChen-AI/comfyui-workflow-skill) | Claude Code, Cursor, Generic Agent | Generate ComfyUI workflow JSON from natural language. | Templates, node definitions, model workflows | Active | Medium |
 | [SlavaSexton/ComfyUI-Agent-Kit](https://github.com/SlavaSexton/ComfyUI-Agent-Kit) | Claude Code, Codex, Gemini CLI | Drive local ComfyUI end to end from an agent. | Skill, prompt recipes, templates, automation | Active | Medium |
 | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | Claude Code, Codex, Cursor, Copilot, Windsurf | End-to-end agentic video production from research and scripting through asset generation, editing, localization, rendering, and post-render QA. | 12 pipelines, 100+ tools, 700+ skills, schemas, Remotion, FFmpeg, tests | Active | High |
+| [Chrixtia/open-mograph](https://github.com/Chrixtia/open-mograph) | Claude Code, Codex, Cursor, Generic Agent, MCP | Six agent skills + MCP server for editable motion graphics with Remotion, Three.js and HTML Canvas (MIT; install: `npx skills add Chrixtia/open-mograph`). | Skills, MCP server, Remotion, Three.js, HTML Canvas | Active | Medium |
 
 ## Browser and Web
 
