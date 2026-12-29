@@ -134,6 +134,7 @@ Skills оцениваются перед включением. Stars — тол�
 | [snyk/agent-scan](https://github.com/snyk/agent-scan) | MCP, Generic Agent, Claude, Codex | Сканировать AI agents, MCP servers и agent skills на уязвимости и рискованное поведение tools. | Security scanner, CLI, rules | Active | High |
 | [trailofbits/skills](https://github.com/trailofbits/skills) | Claude Code | Workflows от Trail of Bits для security research, поиска уязвимостей и аудита. | Skills, audit workflows, examples | Active | High |
 | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Generic Agent, MCP | Проводить red-team проверку AI-инфраструктуры через сканы agent, skill, MCP, jailbreak и LLM security. | Red-team platform, scanners, reports | Active | High |
+| [remmapai/remmap](https://github.com/remmapai/remmap) | Claude, Codex, Cursor, Generic Agent | Проверять безопасность конфигураций MCP-серверов, Agent Skills и файлов инструкций и просматривать предложенные исправления перед их применением. | Agent Skills, CLI | Active | Medium |
 
 ## DevOps and Cloud
 
