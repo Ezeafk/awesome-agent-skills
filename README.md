@@ -187,6 +187,8 @@ Inclusion guide: 8-10 = recommended, 6-7 = acceptable with caveats, 4-5 = use wi
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | Claude Code, MCP, SEO, GEO | Comprehensive Claude Code SEO skill suite for technical SEO, content quality, schema, GEO/AEO, local SEO, backlinks, e-commerce, international SEO, and reporting. | Skills, sub-agents, commands, MCP extensions, reports, tests | Active | High |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Claude Code, Codex | Marketing skills for CRO, copywriting, SEO, analytics, and growth. | Skills, marketing workflows | Active | Medium |
 
+| [Tokino Google Review Link](https://github.com/b48293920-boop/google-review-link-skill) | Codex, Claude, Generic Agent | Make a Google review link and QR card and draft an honest review request for a local business. | Skill, browser workflow, request example | Active | Low |
+
 ## Personal Productivity
 
 | Skill | Platform | Use case | Includes | Status | Risk |
@@ -241,3 +243,4 @@ Pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
