@@ -57,6 +57,7 @@ Inclusion guide: 8-10 = recommended, 6-7 = acceptable with caveats, 4-5 = use wi
 ## Core Skill Registries
 
 | Skill | Platform | Use case | Includes | Status | Risk |
+- [Artificial Persona Marketplace](https://artificialpersona.org/marketplace) - Open marketplace mirroring 488+ open-source skills, plugins, MCP servers, and shareable personas with public usage statistics.
 |---|---|---|---|---|---|
 | [anthropics/skills](https://github.com/anthropics/skills) | Claude, Generic Agent | Public repository for Agent Skills. | Skills, examples, references | Active | Low |
 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Claude Code, MCP, Generic Agent | Official Anthropic-managed directory of Claude Code plugins. | Plugins, skills, commands, agents, MCP configs | Active | Medium |
